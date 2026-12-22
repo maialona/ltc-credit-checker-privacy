@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隱私權政策 — 長照積分健檢</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+    h2 {
+      margin-top: 1.8rem;
+      font-size: 1.15rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: -6px;
+    }
+    ul {
+      padding-left: 1.3rem;
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>隱私權政策 — 長照積分健檢</h1>
+    <p class="updated">最後更新日期：2026-12-22</p>
+
+    <p>「長照積分健檢」Chrome 擴充功能（以下簡稱「本擴充功能」）重視您的個人隱私。本擴充功能完全於您的瀏覽器本機運作，<strong>不會將任何資料傳送至開發者伺服器或任何第三方服務</strong>。</p>
+
+    <h2>一、我們會讀取與處理哪些資料</h2>
+    <ul>
+      <li>僅在您造訪衛生福利部「長照機構暨長照人員相關管理資訊系統」（<code>https://ltcpap.mohw.gov.tw/molc/*</code>）的「200-個人積分查詢」頁面時，讀取頁面中的<strong>人員類別</strong>、<strong>證書效期日期</strong>與<strong>各項課程數值積分</strong>，用以計算積分缺口與補課建議。</li>
+      <li>本擴充功能<strong>刻意不讀取、不儲存、也不傳輸</strong>您的姓名、身分證字號、帳號密碼或其他個人識別資訊。</li>
+    </ul>
+
+    <h2>二、資料如何儲存</h2>
+    <ul>
+      <li>所有資料僅暫存於您裝置瀏覽器內的本機儲存空間（<code>chrome.storage.local</code> 與 <code>chrome.storage.session</code>）：
+        <ul>
+          <li>上次積分健檢的數值摘要快照（讓您離開衛福部網站後仍可查看）。</li>
+          <li>頁內健檢面板的隱藏／收合顯示偏好。</li>
+          <li>當前瀏覽器工作階段的分頁對應紀錄（關閉瀏覽器後自動清除）。</li>
+        </ul>
+      </li>
+      <li>本擴充功能不使用雲端同步（<code>chrome.storage.sync</code>），也不使用任何 Cookie、分析工具或追蹤程式碼。</li>
+    </ul>
+
+    <h2>三、第三方服務與資料分享</h2>
+    <p>本擴充功能不使用任何第三方服務，亦不會出售、交換、出租或分享您的任何資料予第三方。</p>
+
+    <h2>四、資料保留與刪除方式</h2>
+    <ul>
+      <li>您可以隨時點擊瀏覽器右上角的「長照積分健檢」圖示，在視窗中點擊<strong>「清除快取」</strong>按鈕，立即刪除本機暫存的健檢資料。</li>
+      <li>移除本擴充功能後，瀏覽器會自動清除其儲存的所有本機資料。</li>
+    </ul>
+
+    <h2>五、權限使用說明</h2>
+    <ul>
+      <li><code>storage</code>：於本機儲存健檢快取與面板顯示偏好。</li>
+      <li><code>activeTab</code>：於您點擊工具列圖示時，辨識目前分頁並顯示對應狀態。</li>
+      <li><code>https://ltcpap.mohw.gov.tw/*</code>：僅限於衛福部長照人員系統網站啟用，不存取任何其他網站。</li>
+    </ul>
+
+    <h2>六、隱私權政策修訂</h2>
+    <p>若本擴充功能未來有資料處理方式的變更，我們將更新本頁面內容並修改上方的「最後更新日期」。</p>
+
+    <h2>七、聯絡方式</h2>
+    <p>若您對本隱私權政策有任何疑問，歡迎透過 GitHub 專案頁面聯繫我們：<br>
+      <a href="https://github.com/maialona/ltc-credit-checker-privacy/issues" target="_blank" rel="noopener noreferrer">https://github.com/maialona/ltc-credit-checker-privacy/issues</a>
+    </p>
+
+    <footer>
+      本擴充功能為非官方免費輔助工具，與衛生福利部無關。
+    </footer>
+  </main>
+</body>
+</html>
