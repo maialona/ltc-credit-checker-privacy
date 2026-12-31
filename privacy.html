@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>隱私權政策 — 長照積分健檢</title>
+  <title>隱私權政策 — 長照小卡管家｜積分健檢</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -72,43 +72,59 @@
 </head>
 <body>
   <main>
-    <h1>隱私權政策 — 長照積分健檢</h1>
-    <p class="updated">最後更新日期：2026-12-22</p>
+    <h1>隱私權政策 — 長照小卡管家｜積分健檢</h1>
+    <p class="updated">最後更新日期：2026-12-31</p>
 
-    <p>「長照積分健檢」Chrome 擴充功能（以下簡稱「本擴充功能」）重視您的個人隱私。本擴充功能完全於您的瀏覽器本機運作，<strong>不會將任何資料傳送至開發者伺服器或任何第三方服務</strong>。</p>
+    <p>「長照小卡管家」Chrome 擴充功能（以下簡稱「本擴充功能」）重視您的個人隱私。本擴充功能完全於您的瀏覽器本機運作，提供「個人查詢」與「機構管理員」兩種模式，兩者處理的資料不同，分述如下。無論使用何種模式，<strong>不會將任何資料傳送至開發者伺服器或任何第三方服務</strong>。</p>
 
     <h2>一、我們會讀取與處理哪些資料</h2>
     <ul>
-      <li>僅在您造訪衛生福利部「長照機構暨長照人員相關管理資訊系統」（<code>https://ltcpap.mohw.gov.tw/molc/*</code>）的「200-個人積分查詢」頁面時，讀取頁面中的<strong>人員類別</strong>、<strong>證書效期日期</strong>與<strong>各項課程數值積分</strong>，用以計算積分缺口與補課建議。</li>
-      <li>本擴充功能<strong>刻意不讀取、不儲存、也不傳輸</strong>您的姓名、身分證字號、帳號密碼或其他個人識別資訊。</li>
+      <li><strong>個人查詢模式</strong>：僅在您造訪衛生福利部「長照機構暨長照人員相關管理資訊系統」（<code>https://ltcpap.mohw.gov.tw/molc/*</code>）的「200-個人積分查詢」頁面時處理下列資料：
+        <ul>
+          <li><strong>讀取項目</strong>：人員類別、國籍別（本國籍或外國籍）、證書效期、查詢區間與各項課程積分數值。</li>
+          <li><strong>使用目的</strong>：計算積分缺口與補課建議。</li>
+          <li><strong>不擷取的項目</strong>：不擷取、不儲存、也不傳輸您的姓名、身分證字號或帳號密碼。人員類別欄位若附有證書編號或證號，會立即剔除，不會保存。</li>
+        </ul>
+      </li>
+      <li><strong>機構管理員模式</strong>：僅在您主動於「小卡管家 機構版」分頁上傳由衛福部系統匯出之「證明管理」與「機構人員教育訓練積分名冊」（<code>.xlsx</code> / <code>.xls</code> / <code>.csv</code>）時處理下列資料：
+        <ul>
+          <li><strong>讀取項目</strong>：清冊內的人員姓名（含外文姓名）、身分證／居留證／護照或統一證號、國籍、職業類別、證明字號與證照資訊、認證效期、所屬機構，以及課程明細與積分。</li>
+          <li><strong>使用目的</strong>：比對人員與課程、計算積分缺口與換證急迫度、產生補課通知文字，以及匯出報表。</li>
+          <li><strong>證號遮蔽</strong>：畫面、通知文字與匯出報表預設遮蔽證號；您可自行切換為完整顯示，切換後複製或匯出的內容也會包含完整證號。</li>
+        </ul>
+      </li>
     </ul>
 
     <h2>二、資料如何儲存</h2>
     <ul>
-      <li>所有資料僅暫存於您裝置瀏覽器內的本機儲存空間（<code>chrome.storage.local</code> 與 <code>chrome.storage.session</code>）：
+      <li><strong>個人查詢模式</strong>：僅暫存於您裝置瀏覽器內的本機儲存空間（<code>chrome.storage.local</code> 與 <code>chrome.storage.session</code>）：
         <ul>
-          <li>上次積分健檢的數值摘要快照（讓您離開衛福部網站後仍可查看）。</li>
-          <li>頁內健檢面板的隱藏／收合顯示偏好。</li>
+          <li>上次個人積分健檢的結果，包含人員類別、國籍別、證書效期、查詢區間與各項積分（讓您離開衛福部網站後仍可查看）。</li>
+          <li>使用模式（個人／機構管理員）與頁內健檢面板的隱藏／收合顯示偏好。</li>
           <li>當前瀏覽器工作階段的分頁對應紀錄（關閉瀏覽器後自動清除）。</li>
         </ul>
       </li>
+      <li><strong>機構管理員模式</strong>：您上傳的清冊與所有試算結果<strong>僅存於該分頁的記憶體中</strong>，<strong>不會寫入 <code>chrome.storage</code></strong>；點擊「清空資料」或關閉分頁後即清除。</li>
+      <li><strong>您自行複製或匯出的內容</strong>：複製的通知文字會留在您的剪貼簿，匯出的 Excel／CSV 報表會存入您的電腦，兩者皆含有人員姓名。這些內容不受本擴充功能控管，請依貴機構的個人資料保護規定妥善保管與刪除。</li>
       <li>本擴充功能不使用雲端同步（<code>chrome.storage.sync</code>），也不使用任何 Cookie、分析工具或追蹤程式碼。</li>
     </ul>
 
     <h2>三、第三方服務與資料分享</h2>
-    <p>本擴充功能不使用任何第三方服務，亦不會出售、交換、出租或分享您的任何資料予第三方。</p>
+    <p>本擴充功能不使用任何第三方服務，亦不會出售、交換、出租或分享您的任何資料予第三方。開發者無法取得您在本擴充功能中處理的任何資料。</p>
+    <p>本擴充功能對使用者資料的使用，遵循 <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Chrome 線上應用程式商店使用者資料政策</a>，包括其中的「有限使用」（Limited Use）規定，僅用於提供本政策所述的積分健檢功能。</p>
 
     <h2>四、資料保留與刪除方式</h2>
     <ul>
-      <li>您可以隨時點擊瀏覽器右上角的「長照積分健檢」圖示，在視窗中點擊<strong>「清除快取」</strong>按鈕，立即刪除本機暫存的健檢資料。</li>
-      <li>移除本擴充功能後，瀏覽器會自動清除其儲存的所有本機資料。</li>
+      <li><strong>個人查詢模式</strong>：您可以隨時點擊瀏覽器右上角的「長照小卡管家」圖示，在視窗中點擊<strong>「清除快取」</strong>按鈕，立即刪除上次的健檢結果。未清除時，結果會保留到下次查詢覆蓋或移除本擴充功能為止。</li>
+      <li><strong>機構管理員模式</strong>：點擊<strong>「清空資料」</strong>或關閉分頁，即清除該次上傳的清冊與試算結果。</li>
+      <li>移除本擴充功能後，瀏覽器會自動清除其儲存的所有本機資料，包含使用模式與顯示偏好；您已匯出的檔案不受影響，需自行刪除。</li>
     </ul>
 
     <h2>五、權限使用說明</h2>
     <ul>
-      <li><code>storage</code>：於本機儲存健檢快取與面板顯示偏好。</li>
+      <li><code>storage</code>：於本機儲存上次的個人健檢結果、使用模式與面板顯示偏好；不儲存機構清冊。</li>
       <li><code>activeTab</code>：於您點擊工具列圖示時，辨識目前分頁並顯示對應狀態。</li>
-      <li><code>https://ltcpap.mohw.gov.tw/*</code>：僅限於衛福部長照人員系統網站啟用，不存取任何其他網站。</li>
+      <li><code>https://ltcpap.mohw.gov.tw/*</code>：僅限於衛福部長照人員系統網站啟用，用於讀取個人積分查詢頁面，不存取任何其他網站。</li>
     </ul>
 
     <h2>六、隱私權政策修訂</h2>
